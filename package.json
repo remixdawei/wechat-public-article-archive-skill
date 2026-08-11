@@ -1,0 +1,14 @@
+{
+  "name": "wechat-public-article-archive-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "No-login local archiving for known public WeChat Official Account article URLs.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check skills/wechat-public-article-archive/scripts/html.mjs && node --check skills/wechat-public-article-archive/scripts/archive.mjs && node --check skills/wechat-public-article-archive/scripts/wechat-public-archive.mjs && npm test"
+  }
+}

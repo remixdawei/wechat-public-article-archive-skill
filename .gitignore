@@ -1,0 +1,23 @@
+# Local archives and research data
+archive/
+archives/
+data/
+runs/
+var/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.har
+*.html
+
+# Credentials and local tooling
+.env
+.env.*
+!.env.example
+cookies.txt
+*.pem
+*.key
+*.log
+node_modules/
+.DS_Store
